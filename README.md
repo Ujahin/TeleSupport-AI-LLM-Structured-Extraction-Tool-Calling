@@ -1,5 +1,6 @@
 # TeleSupport AI – LLM Structured Extraction & Tool-Calling Assistant
 
+[[Open In Colab](https://colab.research.google.com/drive/1xoVsxwYEHbDt-AYnegV9ety7epsVafiq?usp=sharing)]
 ## Project Overview
 
 TeleSupport AI is an AI-powered telecom customer support prototype developed using Large Language Models (LLMs), Pydantic, OpenAI-compatible APIs, LangChain, and Ollama.
